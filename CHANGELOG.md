@@ -7,6 +7,14 @@ and the project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [0.1.11] - 2026-11-30
+
+### Changed
+
+- `renovatebot/github-action` in the Renovate workflow moves from `v46.3.15` to
+  `v47.0.0` (pinned by commit SHA). v47 bundles Renovate CLI v45; none of its
+  breaking changes apply (github-actions manager only, onboarding disabled).
+
 ## [0.1.10] - 2026-11-30
 
 ### Changed
