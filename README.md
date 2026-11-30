@@ -18,7 +18,7 @@ authorized security work.
 
 </div>
 
-Version: `0.1.10`
+Version: `0.1.11`
 
 > [!NOTE]
 > Screenshots are real, sanitized captures from the configured Terminator
